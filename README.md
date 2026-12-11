@@ -13,6 +13,9 @@ Aspiring **Solana / Ethereum blockchain developer**, currently learning **Solidi
 #### Projects
 | Project | Description | Stack |
 |---|---|---|
-| _coming soon_ | first contracts in progress | Solidity |
+| [Bob-Token](https://github.com/ethbob/Bob-Token) | ERC-20 written from scratch: supply cap, owner mint, burn; unit, fuzz and invariant tests | Solidity, Foundry |
+| [ERC-721-NFT](https://github.com/ethbob/ERC-721-NFT) | ERC-721 from scratch: paid mint with supply and per-wallet limits, safe transfers, re-entrancy test | Solidity, Foundry |
+| [Ethernaut-Writeups](https://github.com/ethbob/Ethernaut-Writeups) | Ethernaut levels 0–10: Foundry exploits and vulnerability writeups | Solidity, Foundry |
+| [Staking_Rewards](https://github.com/ethbob/Staking_Rewards) | Synthetix-style staking with linear rewards; 100% coverage, invariant tests, Slither-reviewed | Solidity, Foundry, OpenZeppelin |
 
 _Profile in progress — actively learning and building. Check back for updates._
